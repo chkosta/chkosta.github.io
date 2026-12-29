@@ -14,7 +14,7 @@ export const projectsConfig = {
       group: "MOBILE DEVELOPMENT",
       title: "Quizzify",
       description:
-        "Quizzify is a mobile app offering a collection of educational and logic-based games.",
+        "Quizzify is a cross-platform app offering a collection of interactive games.",
       icons: [
         {
           name: "Website",
