@@ -61,28 +61,27 @@ const ExperiencePage = (props: IExperiencePageProps) => {
         PROJECTS
       </Typography>
       <Typography mt={1} fontSize={16}>
-        <span style={{ fontWeight: "bold" }}>Quizzify</span> | Mobile
+        <span style={{ fontWeight: "bold" }}>Quizzify</span> | Cross-Platform
         Application
       </Typography>
       <Typography mt={1} component="ul">
         <li>
-          Built and launched an Android mobile application featuring real-time
-          multiplayer games, custom game creation, competitive leaderboards,
-          ranking systems, and player progression tracking.
+          Developed and launched a cross-platform application featuring
+          interactive games, custom game creation, AI-assisted content
+          generation, and real-time multiplayer experiences.
         </li>
         <li>
-          Built an administration portal for user management, system analytics,
-          and platform oversight, improving operational monitoring and control.
+          Developed an administration portal providing user management, platform
+          analytics, and administrative tools for monitoring and managing
+          platform operations.
         </li>
         <li>
-          Developed the frontend using React Native, Expo, and TypeScript,
-          delivering a responsive and engaging experience across Android
-          devices.
+          Designed and implemented frontend and backend functionality across web
+          and mobile platforms, delivering a seamless user experience.
         </li>
         <li>
-          Architected backend services with Node.js, Express.js, Socket.IO, and
-          PostgreSQL to support low-latency gameplay, real-time communication,
-          and persistent user data.
+          Technologies used include Next.js, React Native, Expo, TypeScript,
+          Node.js, Express.js, Socket.IO, and PostgreSQL.
         </li>
       </Typography>
 
